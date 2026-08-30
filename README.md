@@ -35,10 +35,11 @@ I'm studying Computer Engineering (100% English) at **Eastern Mediterranean Univ
 
 Built *"Building Your First Local RAG Application with Foundry Local"* — a fully offline Retrieval-Augmented Generation assistant powered by **Microsoft Foundry Local** for on-device LLM inference, no cloud or API keys required at query time.
 
-- Pipeline: chunk → embed → cosine-similarity retrieval → grounded generation, with source citations and a "don't know" fallback to prevent hallucination
-- Solved a live platform constraint: Foundry Local's embedding models require Windows 11 24H2+, so designed a pluggable embedding backend with a local ONNX fallback to keep the app fully offline on any Windows version
-- Delivered as CLI + Streamlit web UI, backed by 27 passing automated tests
-- **Stack:** Python, Microsoft Foundry Local SDK, SQLite, Streamlit → [`foundry-local-rag-assistant`](https://github.com/MMertAvc/foundry-local-rag-assistant)
+- Developed an Offline RAG Assistant: Built a 100% on-device Retrieval-Augmented Generation system using Microsoft Foundry Local for LLM inference (phi-3.5-mini), eliminating API costs and cloud dependency.
+- Architected the NLP Pipeline: Implemented paragraph-aware chunking, SQLite-based vector storage, and a pure-Python cosine similarity retriever with a strict 0.42 threshold and source citations to prevent AI hallucinations.
+- Solved Platform Constraints: Bypassed Foundry Local's Windows 11 (24H2+) embedding limitations by designing a pluggable backend with an automatic ONNX Runtime fallback (fastembed).
+- Delivered Multiple UIs & Robust Testing: Shipped the application as a CLI, a Streamlit dashboard, and a custom HTML/JS Web UI powered by Starlette and Uvicorn, validating pipeline integrity with 31 unit and integration tests.
+- **Stack:** Python, Microsoft Foundry Local SDK, ONNX, SQLite, Streamlit, Starlette → foundry-local-rag-assistant(https://github.com/MMertAvc/foundry-local-rag-assistant)
 
 </td>
 </tr>
